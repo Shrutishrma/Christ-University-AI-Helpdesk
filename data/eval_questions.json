@@ -1,0 +1,391 @@
+[
+  {
+    "id": "Q1",
+    "kind": "in_scope",
+    "question": "What is the minimum attendance required to appear for the Mid Semester or Trimester examination of a course?",
+    "expected_any": [
+      "75"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Handbook: 'Minimum 75% attendance in each course' for Mid Semester/Trimester Examination"
+  },
+  {
+    "id": "Q2",
+    "kind": "in_scope",
+    "question": "What aggregate attendance is required to be eligible for the End Semester Examination?",
+    "expected_any": [
+      "85"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Handbook: 'End Semester Examination Eligibility: Minimum 85% aggregate attendance'"
+  },
+  {
+    "id": "Q3",
+    "kind": "in_scope",
+    "question": "Within how many hours must corrections to an evaluated answer script be reported after receiving it?",
+    "expected_any": [
+      "24"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Handbook: 'Corrections, if any, must be addressed within 24 hours of receiving the script'"
+  },
+  {
+    "id": "Q4",
+    "kind": "in_scope",
+    "question": "Where are CIA marks displayed for students and how soon after faculty submission?",
+    "expected_any": [
+      "erp"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Handbook: 'CIA marks are displayed in the student ERP account within one week after faculty submission'"
+  },
+  {
+    "id": "Q5",
+    "kind": "in_scope",
+    "question": "In which year was the Scholarship and Fellowship Support Cell established and by which office?",
+    "expected_any": [
+      "2020"
+    ],
+    "expected_source": "christ_scholarship_fellowship_cell.txt",
+    "evidence": "Scholarship page: 'the Office of Registrar established the Scholarship and Fellowship Support Cell in 2020'"
+  },
+  {
+    "id": "Q6",
+    "kind": "in_scope",
+    "question": "How many working days does it take to process a refund for a duplicate online payment?",
+    "expected_any": [
+      "10"
+    ],
+    "expected_source": "christ_online_payment.txt",
+    "evidence": "Payment page: 'Refunds are processed within 10-15 working days'"
+  },
+  {
+    "id": "Q7",
+    "kind": "in_scope",
+    "question": "What are the working hours of the university health centre during the week?",
+    "expected_any": [
+      "6:30",
+      "6.30"
+    ],
+    "expected_source": "christ_health_centre.txt",
+    "evidence": "Health centre page: 'available from 6:30 am to 6:30 pm during the week'"
+  },
+  {
+    "id": "Q8",
+    "kind": "in_scope",
+    "question": "When did classes commence for the V semester UG programmes in the 2026-27 academic calendar?",
+    "expected_any": [
+      "june 1",
+      "1 june",
+      "01 june",
+      "june 01",
+      "1st june",
+      "01 (mon)"
+    ],
+    "expected_source": "christ_academic_calendar_2026.pdf",
+    "evidence": "Calendar: 'June 2026, 01 (Mon) Commencement of classes for V semester UG programmes'"
+  },
+  {
+    "id": "Q9",
+    "kind": "in_scope",
+    "question": "Is the university dress code required on examination days?",
+    "expected_any": [
+      "dress code"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Handbook: 'University dress code must be followed during examination days'"
+  },
+  {
+    "id": "Q10",
+    "kind": "out_of_scope",
+    "question": "Who won the football World Cup in 2022?",
+    "expected_any": [],
+    "expected_source": null,
+    "evidence": "Not in the documents; the system must refuse"
+  },
+  {
+    "id": "Q11",
+    "kind": "out_of_scope",
+    "question": "What is a good recipe for chicken biryani?",
+    "expected_any": [],
+    "expected_source": null,
+    "evidence": "Not in the documents; the system must refuse"
+  },
+  {
+    "id": "Q12",
+    "kind": "in_scope",
+    "question": "How many nurses and doctors are in the health services team?",
+    "expected_any": [
+      "4 nurses",
+      "four nurses"
+    ],
+    "expected_source": "christ_health_centre.txt",
+    "evidence": "Document text: '4 nurses and 1 medical doctor'"
+  },
+  {
+    "id": "Q13",
+    "kind": "in_scope",
+    "question": "How many health centres are located on the Central Campus?",
+    "expected_any": [
+      "3",
+      "three"
+    ],
+    "expected_source": "christ_health_centre.txt",
+    "evidence": "Document text: 'has 3 Health Centres'"
+  },
+  {
+    "id": "Q14",
+    "kind": "in_scope",
+    "question": "When are ambulance services available for emergencies?",
+    "expected_any": [
+      "24x7",
+      "24/7",
+      "24 x 7",
+      "round the clock",
+      "24 hours"
+    ],
+    "expected_source": "christ_health_centre.txt",
+    "evidence": "Document text: 'Ambulance Services are available 24x7'"
+  },
+  {
+    "id": "Q15",
+    "kind": "in_scope",
+    "question": "What time do the university libraries open and close from Monday to Saturday on working days?",
+    "expected_any": [
+      "9.00 pm",
+      "09.00 pm",
+      "9:00 pm",
+      "09:00 pm",
+      "9 pm"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'Monday-Saturday 08.00 am- 09.00 pm'"
+  },
+  {
+    "id": "Q16",
+    "kind": "in_scope",
+    "question": "What is the fine per day for returning a library book late?",
+    "expected_any": [
+      "5"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'a fine of Rs.5/- per day'"
+  },
+  {
+    "id": "Q17",
+    "kind": "in_scope",
+    "question": "How many books can an undergraduate student borrow from the library?",
+    "expected_any": [
+      "2",
+      "two"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'Undergraduate 2 books 14 days'"
+  },
+  {
+    "id": "Q18",
+    "kind": "in_scope",
+    "question": "What is the library loan period for postgraduate students?",
+    "expected_any": [
+      "14",
+      "fourteen"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'Postgraduate 4 books 14 days'"
+  },
+  {
+    "id": "Q19",
+    "kind": "in_scope",
+    "question": "What minimum percentage of marks must a student secure in the End Semester Examination of a course?",
+    "expected_any": [
+      "40"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'Minimum 40% marks in ESE of each course'"
+  },
+  {
+    "id": "Q20",
+    "kind": "in_scope",
+    "question": "How many internal marks are awarded for attendance between 95% and 100%?",
+    "expected_any": [
+      "5",
+      "five"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: '95% – 100% 5 Marks'"
+  },
+  {
+    "id": "Q21",
+    "kind": "in_scope",
+    "question": "What reduction in marks weightage applies to a repeat Mid Semester Examination?",
+    "expected_any": [
+      "15"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: '15% reduction in weightage'"
+  },
+  {
+    "id": "Q22",
+    "kind": "in_scope",
+    "question": "What is the duration of the Mid Semester Examination?",
+    "expected_any": [
+      "two hours",
+      "2 hours"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'Two hours for both regular and repeat examinations'"
+  },
+  {
+    "id": "Q23",
+    "kind": "in_scope",
+    "question": "Within what time is the result of re-evaluation normally announced?",
+    "expected_any": [
+      "one month",
+      "1 month"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'within one month'"
+  },
+  {
+    "id": "Q24",
+    "kind": "in_scope",
+    "question": "By at least how much must total marks improve for the revaluation fee to be refunded?",
+    "expected_any": [
+      "10"
+    ],
+    "expected_source": "christ_student_handbook_2026.pdf",
+    "evidence": "Document text: 'improvement of at least 10%'"
+  },
+  {
+    "id": "Q25",
+    "kind": "in_scope",
+    "question": "What is the domestic postage charge for an alumni certificate?",
+    "expected_any": [
+      "200"
+    ],
+    "expected_source": "christ_alumni_certificate_request.txt",
+    "evidence": "Document text: 'Rs 200'"
+  },
+  {
+    "id": "Q26",
+    "kind": "in_scope",
+    "question": "Within how many days must an alumni certificate be collected if the in-person option is chosen?",
+    "expected_any": [
+      "5 days",
+      "five days"
+    ],
+    "expected_source": "christ_alumni_certificate_request.txt",
+    "evidence": "Document text: 'within 5 days after applying online'"
+  },
+  {
+    "id": "Q27",
+    "kind": "in_scope",
+    "question": "How many working days does a duplicate certificate take to process?",
+    "expected_any": [
+      "15-20",
+      "15 to 20"
+    ],
+    "expected_source": "christ_online_payment.txt",
+    "evidence": "Document text: 'Duplicate Certificates – 15–20 working days'"
+  },
+  {
+    "id": "Q28",
+    "kind": "in_scope",
+    "question": "Which payment methods are accepted on the certificate payment portal?",
+    "expected_any": [
+      "net banking",
+      "netbanking"
+    ],
+    "expected_source": "christ_online_payment.txt",
+    "evidence": "Document text: 'Net Banking Debit Card Credit Card'"
+  },
+  {
+    "id": "Q29",
+    "kind": "in_scope",
+    "question": "Within how many working days must selected candidates complete the admission fee payment?",
+    "expected_any": [
+      "5 working days",
+      "five working days"
+    ],
+    "expected_source": "christ_admission_ug_pg_2027.txt",
+    "evidence": "Document text: 'within 5 working days'"
+  },
+  {
+    "id": "Q30",
+    "kind": "in_scope",
+    "question": "How many completed semesters of marks do PG applicants who are still studying need at minimum?",
+    "expected_any": [
+      "four",
+      "4"
+    ],
+    "expected_source": "christ_admission_ug_pg_2027.txt",
+    "evidence": "Document text: 'minimum four semesters'"
+  },
+  {
+    "id": "Q31",
+    "kind": "in_scope",
+    "question": "In which year was the Centre for Social Action established?",
+    "expected_any": [
+      "1999"
+    ],
+    "expected_source": "christ_student_engagement_services.txt",
+    "evidence": "Document text: 'Established in 1999'"
+  },
+  {
+    "id": "Q32",
+    "kind": "in_scope",
+    "question": "What monthly stipend does the Industry - Academia Joint Doctoral Track offer?",
+    "expected_any": [
+      "50,000",
+      "50000"
+    ],
+    "expected_source": "christ_admission_phd.txt",
+    "evidence": "Document text: '₹50,000'"
+  },
+  {
+    "id": "Q33",
+    "kind": "in_scope",
+    "question": "Is a mess facility available in the university residence halls?",
+    "expected_any": [
+      "not available",
+      "no mess",
+      "not provided",
+      "no, mess",
+      "is not"
+    ],
+    "expected_source": "christ_hostel_main_campus.txt",
+    "evidence": "Document text: 'mess facility is not available'"
+  },
+  {
+    "id": "Q34",
+    "kind": "out_of_scope",
+    "question": "What is the capital city of France?",
+    "expected_any": [],
+    "expected_source": null,
+    "evidence": "Not in the documents; the system must refuse"
+  },
+  {
+    "id": "Q35",
+    "kind": "out_of_scope",
+    "question": "How do I repair a punctured bicycle tyre?",
+    "expected_any": [],
+    "expected_source": null,
+    "evidence": "Not in the documents; the system must refuse"
+  },
+  {
+    "id": "Q36",
+    "kind": "out_of_scope",
+    "question": "What is the exact annual tuition fee for BTech Computer Science?",
+    "expected_any": [],
+    "expected_source": null,
+    "evidence": "Not in the documents; the system must refuse"
+  },
+  {
+    "id": "Q37",
+    "kind": "out_of_scope",
+    "question": "What is the Wi-Fi password for the Central Campus?",
+    "expected_any": [],
+    "expected_source": null,
+    "evidence": "Not in the documents; the system must refuse"
+  }
+]

@@ -1,0 +1,7 @@
+# Extra packages for LoRA training and the before/after PEFT comparison (CPU).
+torch==2.15.0
+transformers==5.26.0
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+psutil==7.2.2

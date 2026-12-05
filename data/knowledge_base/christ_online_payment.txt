@@ -1,0 +1,38 @@
+Source: https://christuniversity.in/online-payment-portal
+Fetched: 2026-11-18
+Official Christ University web page.
+
+Certificate/ Registration - Online Payment Portal
+Select Office
+Select Category
+Payment Guidelines and Terms
+Please read carefully before proceeding
+Next Step to Complete Payment
+Step 1: From the first dropdown, select Fee Name = Certificate.
+Step 2: From the second dropdown, select Category = .
+Payment & Transaction Instructions
+Detailed instructions are given as to the procedure to be followed in case of completed transaction and payment confirmation slip received and also failed transaction. Please follow the instructions carefully.
+Once “Pay” option is selected you will be directed for payment through Net Banking / Credit Card / Debit Card. You can choose the desired payment option and proceed. Once the payment is successful, you will get a payment confirmation slip and the payer has to keep the same for reference.
+In case the payment is not successful due to any reason you will get a display on the status of failure in payment.
+If there is heavy delay in response from the system and you have not proceeded with payment and have not given card details, you may restart the payment process and try again.
+If you have given card / net-banking authorization and have not got any response, check with your bank or card issuer to see if the account is debited. If your account has been debited, do not attempt to pay again — contact accounts/finance with the transaction reference.
+Always make a note of reference/transaction details in case of net-banking or card payment.
+Privacy Policy
+The details provided by you shall be utilized only for the purpose of receiving payments to the institution. All data shall be kept secure and shall not be divulged or used for any other purpose.
+Cancellation / Refund Policy
+There is no cancellation option for end users after payment is made. In case of duplicate payment, please approach admin/finance/accounts with transaction proof or bank statement. Refunds are processed within 10–15 working days; gateway/bank processing may take additional 8–15 working days.
+Disclaimer
+The information and documents provided on this site are for information purposes only and do not create any legal commitment. In case inadvertent errors occur, the institution will take corrective action as appropriate.
+I have read and understood the instructions
+Frequently Asked Questions
+Visit the Online Payment Portal on the Christ University website. Choose the required certificate (e.g., WES, Rank, No Backlog, etc.), fill in the necessary details (like Register Number), and proceed to payment through Net Banking, Credit Card, or Debit Card.
+You can pay using: Net Banking Debit Card Credit Card No other payment modes (UPI, wallet, etc.) are accepted on the portal.
+After completing the transaction, a payment confirmation slip will appear. Please save or print this slip for your records. You’ll also receive a confirmation message or email (if applicable).
+If you get a failure message, the payment was not successful. If there’s no response before entering your card/bank details, restart the payment. If you’ve entered details but didn’t receive confirmation: Check if the amount was debited from your bank. If debited, don’t retry. If not debited, you may retry the payment.
+Once the payment is successful, your application is automatically recorded. Keep the transaction/reference number as proof until your certificate is issued.
+Check your spam/junk folder first. If still not received, email your payment reference number and Register Number to exams@christuniversity.in for verification.
+Processing time varies by certificate type: WES / Courier Certificates – 10–15 working days Rank / No Backlog / CGPA Conversion – 5–7 working days Duplicate Certificates – 15–20 working days You’ll be notified once your request is processed.
+No. Each certificate type requires a separate payment and application.
+Immediately email exams@christuniversity.in with your transaction number, correct details, and a brief explanation. Corrections will be verified by the Examination Office.
+For payment or portal issues: support@christuniversity.in For certificate or document queries: exams@christuniversity.in
+>>>>>>>>>>>>>>

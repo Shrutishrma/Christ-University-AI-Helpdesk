@@ -1,0 +1,15 @@
+# environments and builds
+.venv/
+__pycache__/
+node_modules/
+frontend/dist/
+# runtime data (rebuilt or created on first run; the database holds local chat logs)
+data/chroma/
+data/helpdesk.db
+# local backups and the demo video
+backup_before_v2/
+frontend_backup/
+demo/
+*.mp4
+*.log
+.env
